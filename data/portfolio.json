@@ -1,0 +1,121 @@
+{
+  "name": "Tran Tuan Anh",
+  "headerTaglineOne": "Chào sếp 🧏🏻‍♂️ \"Vũ Trần Yến Nhi\"",
+  "headerTaglineTwo": "Em là Trần Tuấn Anh",
+  "headerTaglineThree": "Em 2003, hiện là sinh viên CNTT HUFLIT",
+  "headerTaglineFour": "Em ở Q8, HCM, Việt Nam.",
+  "showCursor": true,
+  "showBlog": true,
+  "darkMode": true,
+  "showResume": true,
+  "socials": [],
+  "projects": [
+    {
+      "id": "1",
+      "title": "Niềng răng",
+      "description": "Chắc gần 1 năm rồi",
+      "imageSrc": "images/1.jpg",
+      "url": "https://www.facebook.com/ttuanh208/"
+    },
+    {
+      "id": "2",
+      "title": "Badminton 🏸",
+      "description": "Còn đánh dở lắm mới chơi 😆",
+      "imageSrc": "images/2.jpg",
+      "url": "https://www.facebook.com/ttuanh208/"
+    },
+    {
+      "id": "3",
+      "title": "Gym 💪",
+      "description": "Lúc trước tập 1 mình, giờ chắc cỡ chục thằng (có group gym bro luôn é) 🤣",
+      "imageSrc": "images/3.jpg",
+      "url": "https://www.facebook.com/ttuanh208/"
+    },
+    {
+      "id": "4",
+      "title": "Banh Bóng ⚽",
+      "description": "Dạo này ít chơi vì bạn bè c3 đi hết rồi (du học, xklđ, công việc, học tập,...)",
+      "imageSrc": "images/4.jpg",
+      "url": "https://www.facebook.com/ttuanh208/"
+    },
+    {
+      "id": "5",
+      "title": "Study date 📚",
+      "description": "Nếu có thời gian rảnh là hay đi coffee học lắm (thích học 1 mình vì dễ học nhưng có sếp thì suy nghĩ lại nhiều 😉)",
+      "imageSrc": "images/6.jpg",
+      "url": "https://www.facebook.com/ttuanh208/"
+    },
+    {
+      "id": "6",
+      "title": "Muse",
+      "description": "Sếnn quá 🤡",
+      "imageSrc": "images/9.jpg",
+      "url": "https://www.facebook.com/ttuanh208/"
+    },
+    {
+      "id": "7",
+      "title": " ",
+      "description": " ",
+      "imageSrc": "images/7.jpg",
+      "url": "https://www.facebook.com/ttuanh208/"
+    },
+    {
+      "id": "8",
+      "title": " ",
+      "description": " ",
+      "imageSrc": "images/8.jpg",
+      "url": "https://www.facebook.com/ttuanh208/"
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "title": "MỤC TIÊU NGHỀ NGHIỆP",
+      "description": "Tìm kiếm một người đồng hành để cùng ăn, cùng chill, cùng làm điều điên rồ nhưng ấm áp mỗi ngày.Muốn cùng nhau trưởng thành, cùng đi qua những ngày mưa, và cùng cười rạng rỡ trong những buổi chiều nắng. 🌤️"
+    },
+    {
+      "id": "2",
+      "title": "KỸ NĂNG CHUYÊN MÔN",
+      "description": "Nhớ sinh nhật, kỷ niệm và sở thích của sếp (nếu được tuyển dụng).Có khả năng cân bằng cảm xúc và biết cách khiến người mình thương thấy an toàn.Biết lắng nghe, không phán xét, luôn tôn trọng sự riêng tư và cảm xúc của đối phương."
+    },
+    {
+      "id": "3",
+      "title": "KINH NGHIỆM LÀM VIỆC",
+      "description": "Không có tiền án “seen không rep”. Thời gian phản hồi tin nhắn trung bình < 30 giây. Cập nhật tình hình “thương” mỗi ngày, không gián đoạn hệ thống."
+    },
+    {
+      "id": "4",
+      "title": "SỞ THÍCH CÁ NHÂN",
+      "description": "Tập gym, nghe nhạc, chill ở quán cà phê nhỏ. Viết, chụp ảnh, du lịch – lưu giữ những khoảnh khắc nhỏ. Làm người khác cười, đặc biệt là sếp."
+    }
+  ],
+  "aboutpara": "Kính gửi Sếp, sau khi xem qua mô tả vị trí “Trợ lý Sếp”, em tin rằng mình là ứng viên phù hợp. Em có đủ yêu thương để chia sẻ, đủ kiên nhẫn để thấu hiểu và đủ nghiêm túc để biến mối quan hệ này thành một hành trình thực sự, chứ không chỉ là cảm xúc nhất thời. Em mong có cơ hội được phỏng vấn — có thể để mình hiểu nhau hơn. Mong Sếp đừng lạnh lùng với em nữa ạ. Nếu cảm thấy phù hợp, em sẵn sàng ký hợp đồng dài hạn, không thời hạn kết thúc. Trân trọng, Trần Tuấn Anh — ứng viên cho vị trí “Trợ lý Sếp” 💖 ('Nếu còn thiếu nhiều thông tin khác hay sai sót gì đó thì hy vọng có thể tìm hiểu thêm sau và bỏ qua nha sếp ^^')",
+  "resume": {
+    "tagline": "👋  I'm a software engineer, product designer.",
+    "description": "I have delivered world-class user experiences to millions of people. Well-versed with React, Javascript, and most of the Web frameworks.",
+    "experiences": [
+      {
+        "id": "1",
+        "dates": "March 2022 - Present",
+        "type": "Full Time",
+        "position": "Frontend Engineer at X",
+        "bullets": "Bullet One, Bullet Two"
+      },
+      {
+        "id": "d495c23b-4f65-479a-9b8a-cfbc1c089725",
+        "dates": "July 2020 - March 2022",
+        "type": "Full Time",
+        "position": "Frontend Engineer at X",
+        "bullets": "Worked on the frontend of a React application, Worked on the frontend of a React application"
+      }
+    ],
+    "education": {
+      "universityName": "University X",
+      "universityDate": "2016-2020",
+      "universityPara": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry&apos;s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book"
+    },
+    "languages": ["Javascript", "HTML5", "CSS", "Python", "Go"],
+    "frameworks": ["React", "Typescript", "NodeJs"],
+    "others": ["Figma", "AdobeXD", "AWS"]
+  }
+}
